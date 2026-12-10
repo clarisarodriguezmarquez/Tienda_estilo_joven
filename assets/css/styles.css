@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff7fa;
+    color: #444;
+    line-height: 1.6;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: #e9a9c2;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 35px;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+/* MENU DE NAVEGACION */
+nav {
+    background-color: white;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 2px 8px #00000010;
+}
+
+nav a {
+    text-decoration: none;
+    color: #b34f78;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e9a9c2;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* SECCIONES */
+section {
+    padding: 55px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #b34f78;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+section p {
+    margin-bottom: 20px;
+}
+
+/* INICIO */
+#inicio {
+    background-color: #fce5ed;
+    margin-top: 25px;
+    border-radius: 12px;
+    padding: 65px 20px;
+}
+
+#inicio a {
+    display: inline-block;
+    background-color: #c86d91;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 15px;
+}
+
+#inicio a:hover {
+    background-color: #a94d73;
+}
+
+/* CATEGORIAS Y BOTONES */
+button {
+    background-color: #c86d91;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #a94d73;
+}
+
+/* PRODUCTOS */
+#lista-productos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.producto {
+    background-color: white;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 3px 12px #00000012;
+    transition: transform 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+}
+
+.producto img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.producto h3 {
+    color: #9e4569;
+    margin: 12px 0 5px;
+}
+
+.producto p {
+    color: #555;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* NOSOTROS */
+#nosotros {
+    background-color: white;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+/* CONTACTO */
+#contacto {
+    background-color: #fce5ed;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    color: #9e4569;
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e5b5c8;
+    border-radius: 8px;
+    margin-top: 5px;
+    font-size: 15px;
+}
+
+form textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+form button {
+    margin-top: 15px;
+}
+
+/* PIE DE PAGINA */
+footer {
+    background-color: #b85f82;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 35px;
+}
+
+/* ADAPTACION A TABLETS */
+@media (max-width: 900px) {
+    #lista-productos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ADAPTACION A CELULARES */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    #lista-productos {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 35px 12px;
+    }
+}
