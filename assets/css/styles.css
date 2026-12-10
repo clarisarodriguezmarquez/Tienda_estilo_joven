@@ -11,7 +11,7 @@ body {
     line-height: 1.6;
 }
 
-/* ENCABEZADO */
+
 header {
     background-color: #e9a9c2;
     color: white;
@@ -29,7 +29,7 @@ header p {
     margin-top: 8px;
 }
 
-/* MENU DE NAVEGACION */
+
 nav {
     background-color: white;
     padding: 18px;
@@ -48,14 +48,14 @@ nav a:hover {
     color: #e9a9c2;
 }
 
-/* CONTENIDO PRINCIPAL */
+
 main {
     width: 90%;
     max-width: 1100px;
     margin: auto;
 }
 
-/* SECCIONES */
+
 section {
     padding: 55px 20px;
     text-align: center;
@@ -71,7 +71,7 @@ section p {
     margin-bottom: 20px;
 }
 
-/* INICIO */
+
 #inicio {
     background-color: #fce5ed;
     margin-top: 25px;
@@ -93,7 +93,7 @@ section p {
     background-color: #a94d73;
 }
 
-/* CATEGORIAS Y BOTONES */
+
 button {
     background-color: #c86d91;
     color: white;
@@ -108,7 +108,7 @@ button:hover {
     background-color: #a94d73;
 }
 
-/* PRODUCTOS */
+
 #lista-productos {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -146,14 +146,14 @@ button:hover {
     font-size: 18px;
 }
 
-/* NOSOTROS */
+
 #nosotros {
     background-color: white;
     border-radius: 12px;
     margin-top: 25px;
 }
 
-/* CONTACTO */
+
 #contacto {
     background-color: #fce5ed;
     border-radius: 12px;
@@ -192,7 +192,7 @@ form button {
     margin-top: 15px;
 }
 
-/* PIE DE PAGINA */
+
 footer {
     background-color: #b85f82;
     color: white;
@@ -201,14 +201,14 @@ footer {
     margin-top: 35px;
 }
 
-/* ADAPTACION A TABLETS */
+
 @media (max-width: 900px) {
     #lista-productos {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-/* ADAPTACION A CELULARES */
+
 @media (max-width: 600px) {
     header h1 {
         font-size: 25px;

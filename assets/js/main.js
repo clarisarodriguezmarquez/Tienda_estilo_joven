@@ -1,4 +1,3 @@
-// 1. CARRITO DE COMPRAS
 
 let cantidad = 0;
 
@@ -15,14 +14,14 @@ botonesComprar.forEach(boton => {
 });
 
 
-// 2. BUSCADOR DE PRODUCTOS
+
 
 const buscador = document.getElementById("buscador");
 const productos = document.querySelectorAll(".producto");
 const sinResultados = document.getElementById("sin-resultados");
 
 
-// 3. FILTRO POR CATEGORIAS
+
 
 const botonesCategoria = document.querySelectorAll(".categoria");
 
@@ -57,12 +56,12 @@ function filtrarProductos() {
 }
 
 
-// ACTIVAR EL BUSCADOR
+
 
 buscador.addEventListener("input", filtrarProductos);
 
 
-// ACTIVAR LOS BOTONES DE CATEGORIAS
+
 
 botonesCategoria.forEach(boton => {
 
@@ -77,7 +76,7 @@ botonesCategoria.forEach(boton => {
 });
 
 
-// 4. VALIDACION DEL FORMULARIO
+
 
 const formulario = document.getElementById("formulario");
 
